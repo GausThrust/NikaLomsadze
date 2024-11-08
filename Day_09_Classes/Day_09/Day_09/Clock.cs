@@ -21,7 +21,7 @@ namespace Day_09
                 if (value >= 0 && value <= 23)
                     hours = value;
                 else
-                    hours = 0; // თუ არასწორი მნიშვნელობაა, მიენიჭება ნულოვანი
+                    hours = 0; 
             }
         }
 
@@ -33,7 +33,7 @@ namespace Day_09
                 if (value >= 0 && value <= 59)
                     minutes = value;
                 else
-                    minutes = 0; // თუ არასწორი მნიშვნელობაა, მიენიჭება ნულოვანი
+                    minutes = 0; 
             }
         }
 
@@ -45,7 +45,7 @@ namespace Day_09
                 if (value >= 0 && value <= 59)
                     seconds = value;
                 else
-                    seconds = 0; // თუ არასწორი მნიშვნელობაა, მიენიჭება ნულოვანი
+                    seconds = 0; 
             }
         }
 
